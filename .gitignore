@@ -5,3 +5,6 @@ __pycache__/
 
 # Personal SQL notebook (contains a local password)
 *.mysql-notebook
+
+# NFL data files (downloaded, not part of the code)
+data/
